@@ -1,0 +1,87 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.main-container {
+    width: 100vw;
+    height: 100vh;
+    background: url('heart-bg.jpg') repeat;
+    background-size: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MEKTUP */
+.envelope-wrapper { cursor: pointer; }
+.bouncing-envelope {
+    width: 180px;
+    animation: bounce 2s infinite ease-in-out;
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-40px); }
+}
+
+/* PENCERE AYARI - DAHA DA BÜYÜTÜLDÜ */
+.window-wrapper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.window-wrapper.active {
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.pixel-window {
+    width: 750px; /* 550px'den 750px'e çıkardık, iyice büyüdü */
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.3)); /* Biraz derinlik kattık */
+}
+
+/* KEDİ AYARI - DAHA ALTA ALINDI */
+.cat-container {
+    position: absolute;
+    top: 84%; /* %58'den %65'e çekerek biraz daha aşağı indirdik */
+    left: 88%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.cat-container:hover {
+    transform: translate(-50%, -50%) scale(1.1); /* Kediye dokununca tepki verir */
+}
+
+.pixel-cat {
+    width: 85px; /* Çok minik kalmaması için hafifçe dokunduk */
+    height: auto;
+}
+/* Senin Bırakacağın Notun Stili */
+.window-note {
+    position: absolute;
+    top: 60%; /* Pencerenin tam orta-üst kısmına denk getirir */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70%;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace; /* Not havası versin diye */
+    font-size: 20px;
+    font-weight: bold;
+    color: #d64545;
+    margin: 0;
+    pointer-events: none; /* Yazı tıklamaya engel olmasın */
+    line-height: 1.4;
+}
+
+.cat-container:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Giriş</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="envelope-wrapper" id="envelope">
+            <img src="envelope.png" alt="Mektup" class="bouncing-envelope">
+        </div>
+
+        <div class="window-wrapper" id="loveWindow">
+            <div class="window-content">
+                <img src="window.png" alt="Pencere" class="pixel-window">
+                
+                <p class="window-note">
+                    Hayatın karmaşasında en güzel tesadüf sensin. Gülüşünle sakinleşiyorum, varlığınla güçleniyorum. İyi ki varsın, iyi ki yanımdasın, iyimi benimsin. Sevgililer Günümüz kutlu olsun canım sevgilimmmm. Seni çok ama çooook seviyorum. Bu site senin için zaten bunu biliyorsun, çok ikna edicisin yaaa hemen ikna oluyorumm. Neyse bugün bizim ilişkideki 24. günümüz ve hala sana ilk günkü gibi aşığımm ve böyle kalacağım. Neyse devam et bakalım bitmedi kediye dokunn.
+                </p>
+
+                <div class="cat-container" onclick="window.location.href='page2.html'">
+                    <img src="cat_heart.gif" alt="Kedi" class="pixel-cat">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const env = document.getElementById('envelope');
+        const win = document.getElementById('loveWindow');
+
+        env.addEventListener('click', () => {
+            env.style.display = 'none'; 
+            win.classList.add('active'); 
+        });
+    </script>
+</body>
+</html>
